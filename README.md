@@ -133,4 +133,4 @@ http://<EC2-public-IP>:5000
 
 ## 🙏 Acknowledgments
 
-Thanks to **Pak-Japan Centre**, **Plus W**, and my instructors for the hands-on Cloud & DevOps training.
+Thanks to **Pak-Japan Centre**, **Plus W**, and Hafiz Muhammad Umair Munir for the hands-on Cloud & DevOps training.
