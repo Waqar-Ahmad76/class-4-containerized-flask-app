@@ -5,6 +5,8 @@ A simple Flask web application containerized with Docker and deployed on an Ubun
 Built as part of my Cloud & DevOps hands-on practice (Class 4: Docker & Containerization).
 
 ---
+**LinkedIN Post** [Here](https://lnkd.in/p/d3jTk93n)
+
 
 ## 📌 Overview
 
